@@ -1,0 +1,2898 @@
+{
+  "items": [
+    {
+      "name": "中央区｜中央（ほんぽーと）図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "北区｜豊栄図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜松浜図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "東区｜山の下図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "東区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "東区｜石山図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "東区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "東区｜東区プラザ図書室",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "東区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "中央区｜舟江図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "中央区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "中央区｜鳥屋野図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "中央区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "中央区｜生涯学習センター図書室",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "中央区｜アルザにいがた図書室",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "中央区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "江南区｜亀田図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "江南区"
+    },
+    {
+      "name": "秋葉区｜新津図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "秋葉区"
+    },
+    {
+      "name": "秋葉区｜荻川図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "秋葉区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "秋葉区｜金津図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "秋葉区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "南区｜白根図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "南区"
+    },
+    {
+      "name": "南区｜月潟図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "南区"
+    },
+    {
+      "name": "西区｜坂井輪図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西区"
+    },
+    {
+      "name": "西区｜内野図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西区",
+      "note": "年末年始は返却ポストの利用制限あり。返却日は公式カレンダーで確認。"
+    },
+    {
+      "name": "西区｜黒埼図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西区"
+    },
+    {
+      "name": "西蒲区｜西川図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "西蒲区｜岩室図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "西蒲区｜潟東図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "西蒲区｜巻図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "新潟市の図書館 年末年始の休館カレンダー",
+        "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "北区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "東区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜16:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "中央区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "江南区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "江南区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "秋葉区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "秋葉区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "南区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "南区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "西区｜区役所・出張所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "西蒲区｜区役所・出張所（巻仮設庁舎）",
+      "category": "行政",
+      "source": {
+        "title": "西蒲区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1220/nishikan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西蒲区",
+      "note": "年末年始の戸籍届出は時間外受付にて24時間対応。"
+    },
+    {
+      "name": "中央区｜新潟市役所",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区",
+      "note": "12月28日以前と1月4日以降の開庁状況は各課へ確認。"
+    },
+    {
+      "name": "全区｜コンビニ証明書交付",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "全区",
+      "note": "マイナンバーカード等が必要。"
+    },
+    {
+      "name": "中央区｜中央区役所休日証明窓口（NEXT21）",
+      "category": "行政",
+      "source": {
+        "title": "新潟市 年末年始の業務のご案内",
+        "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "9:00〜16:30"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "9:00〜16:30"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "北区｜北地区スポーツセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "東区｜東総合スポーツセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜下山スポーツセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜新潟市庭球場",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "中央区｜鳥屋野総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区",
+      "note": "プールは12/28・1/4とも12:00から。"
+    },
+    {
+      "name": "中央区｜新潟市陸上競技場",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "中央区｜新潟市体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "中央区｜西海岸公園市営プール",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "中央区｜鳥屋野運動公園球技場",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "中央区"
+    },
+    {
+      "name": "江南区｜亀田総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "江南区",
+      "note": "プールは12/28の13:00から。"
+    },
+    {
+      "name": "南区｜白根カルチャーセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "南区"
+    },
+    {
+      "name": "南区｜白根総合公園屋内プール",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "12:00〜22:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "12:00〜22:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "南区"
+    },
+    {
+      "name": "南区｜味方体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "南区"
+    },
+    {
+      "name": "西区｜西総合スポーツセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西区",
+      "note": "トレーニング室のみ、プールは12:00〜。"
+    },
+    {
+      "name": "西区｜黒埼地区総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "にいがたスポーツ情報ナビ 2026年12月25日",
+        "url": "https://niigata-kaikou.jp/topic/25367",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西区"
+    },
+    {
+      "name": "北区｜北区文化会館",
+      "category": "教育・文化",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜北地区・木崎・岡方・長浦コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜豊栄総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜遊水館",
+      "category": "スポーツ",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜ビュー福島潟・雁晴れ舎",
+      "category": "観光",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜老人憩の家",
+      "category": "福祉",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜早通・葛塚・南浜・濁川コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜各公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜豊栄さわやか老人福祉センター・北地域保健福祉センター",
+      "category": "福祉",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "北区｜豊栄児童センター・早通児童センター・三ツ森児童館",
+      "category": "福祉",
+      "source": {
+        "title": "北区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "北区"
+    },
+    {
+      "name": "東区｜東区プラザ・わいわいひろば",
+      "category": "地域交流",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜各公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜こども創作活動館",
+      "category": "教育・文化",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜い〜てらす",
+      "category": "地域交流",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "東区｜コミュニティセンター・ハウス、まちづくりセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区",
+      "note": "一部施設は直接確認。"
+    },
+    {
+      "name": "東区｜臨空船江会館・老人憩の家",
+      "category": "福祉",
+      "source": {
+        "title": "東区役所だより 2026年12月20日 1面",
+        "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "東区"
+    },
+    {
+      "name": "江南区｜横越体育センター",
+      "category": "スポーツ",
+      "source": {
+        "title": "江南区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/konan/kohoshi/kuyakusho/r08/konan_1220/konan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "江南区"
+    },
+    {
+      "name": "江南区｜横越総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "江南区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/konan/kohoshi/kuyakusho/r08/konan_1220/konan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "江南区"
+    },
+    {
+      "name": "江南区｜江南区郷土資料館",
+      "category": "教育・文化",
+      "source": {
+        "title": "江南区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/konan/kohoshi/kuyakusho/r08/konan_1220/konan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "江南区"
+    },
+    {
+      "name": "秋葉区｜新津育ちの森",
+      "category": "福祉",
+      "source": {
+        "title": "秋葉区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/akiha/kohoshi/kouhou/r08/akiha_1220/akiha_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      },
+      "ward": "秋葉区",
+      "note": "毎週月曜休館、火〜日曜9:00〜17:00。"
+    },
+    {
+      "name": "西蒲区｜巻・中之口地区公民館、峰岡・漆山公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "西蒲区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1220/nishikan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "西蒲区｜岩室地区公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "西蒲区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1220/nishikan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西蒲区"
+    },
+    {
+      "name": "西蒲区｜西川地区公民館（西川学習館）、潟東地区公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "西蒲区役所だより 2026年12月20日 2面",
+        "url": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1220/nishikan_473_2.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "ward": "西蒲区"
+    }
+  ],
+  "links": [
+    {
+      "name": "新潟市の図書館 年末年始の休館カレンダー",
+      "url": "https://opac.niigatacitylib.jp/oshirase/nenmatsu/nenmatsu.html"
+    },
+    {
+      "name": "新潟市 年末年始の業務のご案内",
+      "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html"
+    },
+    {
+      "name": "にいがたスポーツ情報ナビ 2026年12月25日",
+      "url": "https://niigata-kaikou.jp/topic/25367"
+    },
+    {
+      "name": "北区役所だより 2026年12月20日 2面",
+      "url": "https://www.city.niigata.lg.jp/kita/kohoshi/tayori/r08/kita_1220/kita_473_2.html"
+    },
+    {
+      "name": "東区役所だより 2026年12月20日 1面",
+      "url": "https://www.city.niigata.lg.jp/higashi/kohoshi/kudayori/r08/higashi_1220/higashi_472_1.html"
+    },
+    {
+      "name": "江南区役所だより 2026年12月20日 2面",
+      "url": "https://www.city.niigata.lg.jp/konan/kohoshi/kuyakusho/r08/konan_1220/konan_473_2.html"
+    },
+    {
+      "name": "秋葉区役所だより 2026年12月20日 2面",
+      "url": "https://www.city.niigata.lg.jp/akiha/kohoshi/kouhou/r08/akiha_1220/akiha_473_2.html"
+    },
+    {
+      "name": "西蒲区役所だより 2026年12月20日 2面",
+      "url": "https://www.city.niigata.lg.jp/nishikan/kohoshi/kouhou/r08/nishikan_1220/nishikan_473_2.html"
+    }
+  ]
+}

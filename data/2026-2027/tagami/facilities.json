@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "name": "田上町役場",
+      "category": "行政",
+      "source": {
+        "title": "広報きずな 2026年12月号 年末年始のお知らせ",
+        "url": "https://www.town.tagami.niigata.jp/fs/8/2/3/3/7/_/%E5%BA%83%E5%A0%B1%E3%81%8D%E3%81%9A%E3%81%AAweb685.pdf#page=15",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "婚姻届・死亡届などは休日夜間窓口で受付。"
+    },
+    {
+      "name": "竹の友幼児園・子育て支援センター",
+      "category": "子育て",
+      "source": {
+        "title": "広報きずな 2026年12月号 年末年始のお知らせ",
+        "url": "https://www.town.tagami.niigata.jp/fs/8/2/3/3/7/_/%E5%BA%83%E5%A0%B1%E3%81%8D%E3%81%9A%E3%81%AAweb685.pdf#page=15",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "竹の友幼児園は1月4日希望保育。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.town.tagami.niigata.jp/fs/8/2/3/3/7/_/%E5%BA%83%E5%A0%B1%E3%81%8D%E3%81%9A%E3%81%AAweb685.pdf#page=15",
+      "name": "広報きずな 2026年12月号 年末年始のお知らせ"
+    }
+  ]
+}

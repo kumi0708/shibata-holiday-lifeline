@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "加茂市立図書館",
+      "category": "図書館",
+      "source": {
+        "title": "加茂市立図書館 年末年始の休館案内",
+        "url": "https://www.city.kamo.niigata.jp/docs/343356.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        }
+      },
+      "note": "ブックポスト利用可能（大型絵本除く）。"
+    }
+  ]
+}

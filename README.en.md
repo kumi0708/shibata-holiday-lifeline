@@ -1,4 +1,4 @@
-# Shibata Holiday Lifeline
+# Niigata Holiday Lifeline (Shibata default)
 
 **[Open the web app](https://kumi0708.github.io/shibata-holiday-lifeline/)** | [日本語](README.md)
 
@@ -6,13 +6,21 @@ An unofficial, responsive civic dashboard for Shibata City during the 2026–202
 
 ![Data and date processing](docs/images/pipeline.svg)
 
-## Screenshots
+## Prefecture-wide expansion
+
+![Municipal coverage and collections](docs/images/prefecture-coverage.svg)
+
+Select any of Niigata Prefecture’s 30 municipalities. Shibata remains the default; direct links such as `?city=niigata` are supported. There are 289 published facility schedule entries across all 30 municipalities, 11,760 collection events across 209 groups in five municipalities (Shibata, Niigata City, Nagaoka, Awashimaura, Sekikawa), and published holiday clinic schedules in 12 municipalities. Official waste guidance and prefectural medical consultation are available across all 30. Unverified schedules are never inferred.
+
+The municipal manifest, year-specific records, Niigata’s ward-based JSON subsets and shared prefectural service data keep records isolated. See the [Japanese README](README.md) for the data sources, converters and validation process.
+
+## Initial Shibata screenshots
 
 ![Actual desktop and mobile browser captures](docs/images/browser-captures.svg)
 
 All 36 browser checks passed at 320, 390 and 1360 px. New Year's Day schedules and the next collection date were also checked.
 
-## Features
+## Initial Shibata dataset
 
 - 59 public-facility schedule entries with date navigation, status badges and search.
 - 21 household-waste collection groups with 829 scheduled entries, waste-type filtering and a countdown.
@@ -37,3 +45,5 @@ python tools/convert-waste.py /tmp/shibata-waste-cache
 ```
 
 For the next season, obtain new official schedules, update the converter and add a separate year-pair under `data/`. Validate the data before changing the season and date constants in app.js and the edition label in index.html. Do not reuse last year's unverified dates.
+
+Run `python tools/test-prefecture.py` to validate all 30 municipalities and the five collection datasets.

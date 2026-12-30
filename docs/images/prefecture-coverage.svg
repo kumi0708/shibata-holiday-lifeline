@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500">
+<rect width="1120" height="500" rx="14" fill="#131915"/><g font-family="sans-serif">
+<path stroke="#526c55" d="M26 66H1094M26 455H1094"/>
+<text x="28" y="43" fill="#b3ed9b" font-size="24" font-weight="bold">NIIGATA / MUNICIPAL COVERAGE</text><text x="1090" y="43" text-anchor="end" fill="#ffb85e" font-size="17">2026 — 2027</text>
+<g fill="#202c23" stroke="#6b9e69"><rect x="30" y="91" width="330" height="139" rx="6"/><rect x="395" y="91" width="330" height="139" rx="6"/><rect x="760" y="91" width="330" height="139" rx="6"/></g>
+<g fill="#b3ed9b" font-size="45" font-weight="bold"><text x="54" y="155">30</text><text x="419" y="155">289</text><text x="784" y="155">11,760</text></g>
+<g fill="#f0f4ef" font-size="20"><text x="54" y="194">市町村切替（初期：新発田）</text><text x="419" y="194">施設・日別予定項目</text><text x="784" y="194">収集予定件数／5自治体</text></g>
+<g fill="#ffb85e" font-size="17" font-weight="bold"><text x="30" y="276">WASTE GROUPS / 地区別収集区分</text></g>
+<g fill="#eaf0eb" font-size="16"><text x="30" y="318">新発田市 21</text><text x="30" y="351">新潟市 156</text><text x="30" y="384">長岡市 29</text><text x="30" y="417">粟島浦村 1・関川村 2</text></g>
+<g fill="#89bf8c"><rect x="180" y="300" width="105" height="21" rx="3"/><rect x="180" y="333" width="780" height="21" rx="3"/><rect x="180" y="366" width="145" height="21" rx="3"/><rect x="220" y="399" width="15" height="21" rx="2"/></g>
+<text x="30" y="480" fill="#ffb85e" font-size="17">未収録の地区別日程は推測せず、全30市町村の公式案内へ。</text></g></svg>

@@ -1,0 +1,121 @@
+{
+  "items": [
+    {
+      "name": "市役所本庁舎",
+      "category": "行政",
+      "source": {
+        "title": "妙高市 年末年始市役所・公共施設 開設予定",
+        "url": "https://www.city.myoko.niigata.jp/docs/3928.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "妙高支所",
+      "category": "行政",
+      "source": {
+        "title": "妙高市 年末年始市役所・公共施設 開設予定",
+        "url": "https://www.city.myoko.niigata.jp/docs/3928.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "妙高高原支所",
+      "category": "行政",
+      "source": {
+        "title": "妙高市 年末年始市役所・公共施設 開設予定",
+        "url": "https://www.city.myoko.niigata.jp/docs/3928.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

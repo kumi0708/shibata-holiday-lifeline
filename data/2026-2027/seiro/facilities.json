@@ -1,0 +1,162 @@
+{
+  "items": [
+    {
+      "name": "役場庁舎・保健福祉センター・上水道管理棟",
+      "category": "行政",
+      "source": {
+        "title": "広報せいろう 2026年12月お知らせ号 1頁",
+        "url": "https://www.town.seiro.niigata.jp/material/files/group/5/kouhou20261211.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      }
+    },
+    {
+      "name": "聖籠町立図書館",
+      "category": "図書館",
+      "source": {
+        "title": "広報せいろう 2026年12月お知らせ号 1頁",
+        "url": "https://www.town.seiro.niigata.jp/material/files/group/5/kouhou20261211.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      }
+    },
+    {
+      "name": "聖籠町町民会館・藤寄地区公民館・亀代地区公民館・結いハート聖籠・聖籠町文化会館",
+      "category": "文化",
+      "source": {
+        "title": "広報せいろう 2026年12月お知らせ号 1頁",
+        "url": "https://www.town.seiro.niigata.jp/material/files/group/5/kouhou20261211.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      }
+    },
+    {
+      "name": "聖籠町交流館「杜」・海のにぎわい館",
+      "category": "交流施設",
+      "source": {
+        "title": "広報せいろう 2026年12月お知らせ号 1頁",
+        "url": "https://www.town.seiro.niigata.jp/material/files/group/5/kouhou20261211.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.town.seiro.niigata.jp/material/files/group/5/kouhou20261211.pdf#page=1",
+      "name": "広報せいろう 2026年12月お知らせ号 1頁"
+    }
+  ]
+}

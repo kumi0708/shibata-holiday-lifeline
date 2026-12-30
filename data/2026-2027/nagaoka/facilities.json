@@ -1,0 +1,343 @@
+{
+  "items": [
+    {
+      "name": "市役所・総合窓口（アオーレ長岡）",
+      "category": "行政",
+      "source": {
+        "title": "ながおか市政だより 2026年12月号",
+        "url": "https://www.city.nagaoka.niigata.jp/elibrary/kouhou/nagaoka/file/r0812.pdf#page=10",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "長岡ロングライフセンター",
+      "category": "福祉",
+      "source": {
+        "title": "長岡市施設案内・年末年始休館",
+        "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/longlife.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "高齢者センターふそき",
+      "category": "福祉",
+      "source": {
+        "title": "長岡市施設案内・年末年始休館",
+        "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/fusoki.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "社会福祉センター トモシア",
+      "category": "福祉",
+      "source": {
+        "title": "長岡市施設案内・年末年始休館",
+        "url": "https://www.city.nagaoka.niigata.jp/fukushi/cate04/fukushi-center.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "山古志地域福祉センターなごみ苑",
+      "category": "福祉",
+      "source": {
+        "title": "長岡市施設案内・年末年始休館",
+        "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/yama-nagomi.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "栃尾地域交流拠点施設（トチオーレ）",
+      "category": "地域交流",
+      "source": {
+        "title": "長岡市施設案内・休館日",
+        "url": "https://www.city.nagaoka.niigata.jp/shisei/cate08/tochio-kouryu/reserve.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "12/28・1/4は月曜日の通常休館。"
+    },
+    {
+      "name": "長岡市立劇場",
+      "category": "教育・文化",
+      "source": {
+        "title": "長岡市芸術文化振興財団 年末年始休館",
+        "url": "https://www.nagaoka-caf.or.jp/municipal-theater/performance/event/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E4%BC%91%E9%A4%A8%E6%97%A5-3/",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "中之島文化センター",
+      "category": "教育・文化",
+      "source": {
+        "title": "指定管理者 中之島文化センター休館日",
+        "url": "https://www.shiteikanrisha.jp/nakanoshima-bunka/",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "name": "ながおか市政だより 2026年12月号",
+      "url": "https://www.city.nagaoka.niigata.jp/elibrary/kouhou/nagaoka/file/r0812.pdf#page=10"
+    },
+    {
+      "name": "長岡市施設案内・年末年始休館",
+      "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/longlife.html"
+    },
+    {
+      "name": "長岡市施設案内・年末年始休館",
+      "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/fusoki.html"
+    },
+    {
+      "name": "長岡市施設案内・年末年始休館",
+      "url": "https://www.city.nagaoka.niigata.jp/fukushi/cate04/fukushi-center.html"
+    },
+    {
+      "name": "長岡市施設案内・年末年始休館",
+      "url": "https://www.city.nagaoka.niigata.jp/shisetsu/fukushi/yama-nagomi.html"
+    },
+    {
+      "name": "長岡市施設案内・休館日",
+      "url": "https://www.city.nagaoka.niigata.jp/shisei/cate08/tochio-kouryu/reserve.html"
+    },
+    {
+      "name": "長岡市芸術文化振興財団 年末年始休館",
+      "url": "https://www.nagaoka-caf.or.jp/municipal-theater/performance/event/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E4%BC%91%E9%A4%A8%E6%97%A5-3/"
+    },
+    {
+      "name": "指定管理者 中之島文化センター休館日",
+      "url": "https://www.shiteikanrisha.jp/nakanoshima-bunka/"
+    }
+  ]
+}

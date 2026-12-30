@@ -1,0 +1,1169 @@
+{
+  "items": [
+    {
+      "name": "三条・栄・下田庁舎",
+      "category": "行政",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "窓口業務・証明発行休止。戸籍届は当直室。"
+    },
+    {
+      "name": "コンビニ証明書交付",
+      "category": "行政",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "6:30〜23:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "まちやま・図書館各分館（分室除く）",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ステージえんがわ",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "歴史民俗産業資料館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ほまれあ",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "市民プール",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "サンファーム三条",
+      "category": "地域交流",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "グリーンスポーツセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "三条鍛冶道場",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "諸橋轍次記念館",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "よってげ邸",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "丸井今井邸",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "unknown"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "燕三条Wing",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "unknown"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "あそぼって",
+      "category": "福祉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "地域包括支援センター（嵐南）",
+      "category": "福祉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "TREE",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "unknown"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "道の駅 庭園の郷 保内",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "すまいるランド",
+      "category": "福祉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "児童発達支援センター",
+      "category": "福祉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "12/29は通所支援のみ。"
+    },
+    {
+      "name": "地域包括支援センター（栄）",
+      "category": "福祉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "道の駅 漢学の里しただ",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "CAPTAIN STAG 八木ヶ鼻オートキャンプ場",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "4月上旬まで冬季休館。"
+    },
+    {
+      "name": "中浦ヒメサユリ森林公園",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "4月下旬まで冬季休館。"
+    },
+    {
+      "name": "吉ヶ平自然体感の郷",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "5月末まで冬季休館。"
+    },
+    {
+      "name": "いい湯らてい",
+      "category": "温泉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "当面休館。"
+    },
+    {
+      "name": "たいぶん",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "17:00まで"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "17:00まで"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "17:00まで"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "14:00まで"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "17:00まで"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "17:00まで"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "しらさぎ荘",
+      "category": "温泉",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "18:00まで"
+        },
+        "2027-01-02": {
+          "status": "unknown"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "白鳥の郷公苑",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open"
+        },
+        "2027-01-01": {
+          "status": "open"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ウォータープレイかわさわぜ",
+      "category": "観光",
+      "source": {
+        "title": "広報さんじょう 2026年12月1日号 14頁",
+        "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open"
+        },
+        "2027-01-01": {
+          "status": "open"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "name": "広報さんじょう 2026年12月1日号 14頁",
+      "url": "https://www.city.sanjo.niigata.jp/material/files/group/2/koho20261201_8.pdf#page=1"
+    }
+  ]
+}

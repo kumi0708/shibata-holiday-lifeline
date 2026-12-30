@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "name": "狐の嫁入り屋敷（cafeいろり）",
+      "category": "観光",
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "source": {
+        "title": "阿賀町観光協会 年末年始休館日のお知らせ（2026年）",
+        "url": "https://www.aga-info.jp/event",
+        "checked": "2026-12-30"
+      },
+      "note": ""
+    },
+    {
+      "name": "あがりーな",
+      "category": "子育て",
+      "dates": {
+        "2026-12-28": {
+          "status": "open"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "source": {
+        "title": "あがりーな 2026年12月21日 年末年始の営業について",
+        "url": "https://agari-na.com/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E5%96%B6%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+        "checked": "2026-12-30"
+      },
+      "note": "12/30まで通常営業、1/3再開。通常は火曜休館のため12/29・1/5は年末年始個別告知で開館確認できずunknown。"
+    }
+  ],
+  "links": [
+    {
+      "name": "阿賀町観光協会 年末年始休館日のお知らせ（2026年）",
+      "url": "https://www.aga-info.jp/event"
+    },
+    {
+      "name": "あがりーな 2026年12月21日 年末年始の営業について",
+      "url": "https://agari-na.com/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E5%96%B6%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+    }
+  ]
+}

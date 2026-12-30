@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "name": "アグリよしだ病院",
+      "category": "医療",
+      "source": {
+        "title": "糸魚川市 令和8年度年末年始の診療体制",
+        "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/21378.pdf",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "午前・午後"
+        }
+      },
+      "note": "外来診療の予定。救急対応と異なります。受診前に電話で確認してください。"
+    },
+    {
+      "name": "糸魚川総合病院",
+      "category": "医療",
+      "source": {
+        "title": "糸魚川市 令和8年度年末年始の診療体制",
+        "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/21378.pdf",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "午前・午後"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "午前・午後"
+        }
+      },
+      "note": "外来診療の予定。救急対応と異なります。受診前に電話で確認してください。"
+    }
+  ]
+}

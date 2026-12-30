@@ -1,0 +1,357 @@
+{
+  "items": [
+    {
+      "name": "市役所本庁舎・黒川庁舎",
+      "category": "行政",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "乙・築地地区諸証明交付所",
+      "category": "行政",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "胎内市図書館",
+      "category": "図書館",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "中央公民館・黒川地区公民館",
+      "category": "文化",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "産業文化会館",
+      "category": "文化",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "B&G体育館・サンビレッジ中条",
+      "category": "スポーツ",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "胎内市美術館",
+      "category": "文化",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      }
+    },
+    {
+      "name": "ぷれすぽ胎内",
+      "category": "スポーツ",
+      "source": {
+        "title": "市報たいない 2026年12月15日号 7頁 年末年始業務日程",
+        "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "きのと観光物産館（二代目誠福亭）",
+      "category": "観光",
+      "source": {
+        "title": "胎内市 きのと観光物産館の休館について",
+        "url": "https://www.city.tainai.niigata.jp/sangyo/kanko/kinotokankoubussannkann.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "次の指定管理者が決まるまで営業休止。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.city.tainai.niigata.jp/sangyo/kanko/kinotokankoubussannkann.html",
+      "name": "胎内市 きのと観光物産館の休館について"
+    },
+    {
+      "url": "https://www.city.tainai.niigata.jp/tayori/documents/tainai20261215.pdf#page=7",
+      "name": "市報たいない 2026年12月15日号 7頁 年末年始業務日程"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "items": [
+    {
+      "name": "市役所、支所・連絡所",
+      "category": "行政",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "1月4日から市民生活課の窓口受付9:00〜16:30。"
+    },
+    {
+      "name": "健康こどもプラザ「あすえ～る」",
+      "category": "福祉",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "わんパーク",
+      "category": "福祉",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "12/28午後休業、電話相談・乳幼児一時預かりのみ。"
+    },
+    {
+      "name": "上下水道局",
+      "category": "行政",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "緊急連絡のみ受付。"
+    },
+    {
+      "name": "市民会館",
+      "category": "文化",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ホントカ。",
+      "category": "文化",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ソコラテ",
+      "category": "文化",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "おぢゃ～る",
+      "category": "観光",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "テレワークステーションおぢや",
+      "category": "行政",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "サンプラザ",
+      "category": "観光",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "逸品館",
+      "category": "観光",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜15:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜15:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "錦鯉の里",
+      "category": "観光",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜15:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜15:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "楽集館",
+      "category": "文化",
+      "source": {
+        "title": "小千谷市 年末年始業務案内（2026年12月24日）",
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

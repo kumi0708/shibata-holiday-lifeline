@@ -1,0 +1,86 @@
+{
+  "items": [
+    {
+      "name": "刈羽村役場",
+      "category": "行政",
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "source": {
+        "title": "広報かりわ2026年12月11日号24頁",
+        "url": "https://www.vill.kariwa.niigata.jp/open/info/000000001_0000031554.pdf#page=24",
+        "checked": "2026-12-30"
+      }
+    },
+    {
+      "name": "かりわ保育園・おひさまルーム",
+      "category": "子育て",
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "source": {
+        "title": "広報かりわ2026年12月11日号24頁",
+        "url": "https://www.vill.kariwa.niigata.jp/open/info/000000001_0000031554.pdf#page=24",
+        "checked": "2026-12-30"
+      }
+    }
+  ],
+  "links": [
+    {
+      "name": "広報かりわ2026年12月11日号24頁",
+      "url": "https://www.vill.kariwa.niigata.jp/open/info/000000001_0000031554.pdf#page=24"
+    }
+  ]
+}

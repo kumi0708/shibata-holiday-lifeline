@@ -1,0 +1,75 @@
+{
+  "links": [
+    {
+      "name": "年末年始の業務案内（ごみ収集）",
+      "url": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+      "note": "12/31全市で燃やすごみ特別収集、1/1〜3は収集なし。粗大ごみは12/29〜1/3収集なし。"
+    },
+    {
+      "name": "北区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/kita.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "東区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/higasi.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "中央区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/tyuou.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "江南区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/kounan.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "秋葉区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/akiha.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "南区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/minami.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "西区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/nisi.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "西蒲区　公式地区別収集カレンダー",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/nisikan.html",
+      "note": "町名・自治会名・地図から収集区分を確認できます。"
+    },
+    {
+      "name": "新潟市 収集カレンダーの地区コード地図",
+      "url": "https://niigata.e-map.geogeo.jp/maps?mode=theme&lid=0&mid=2"
+    },
+    {
+      "name": "年末年始のごみの自己搬入",
+      "url": "https://www.city.niigata.lg.jp/kurashi/gomi/oshirase/nenmatsujikohan.html"
+    }
+  ],
+  "note": "収録期間：2026年12月1日から2027年1月31日。令和8年度各区公式ページからリンクされたWeb版の収集曜日・回数と公式年末年始注意事項を日付に展開。12/31は全市燃やすごみ特別収集のみ、1/1〜1/3は収集なし。戸別粗大ごみ・集団資源回収は対象外。同じ町名でも複数コードがあるため、必ず公式地区表・地図で収集区分・時刻を確認してください。",
+  "districtFiles": [
+    "waste-0-0.json",
+    "waste-0-1.json",
+    "waste-1-0.json",
+    "waste-1-1.json",
+    "waste-2-0.json",
+    "waste-2-1.json",
+    "waste-2-2.json",
+    "waste-3-0.json",
+    "waste-3-1.json",
+    "waste-4-0.json",
+    "waste-4-1.json",
+    "waste-5-0.json",
+    "waste-6-0.json",
+    "waste-6-1.json",
+    "waste-7-0.json"
+  ]
+}

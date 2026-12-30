@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "name": "夜間診療所",
+      "category": "医療",
+      "source": {
+        "title": "五泉市 年末年始休診情報（2026年12月8日）",
+        "url": "https://www.city.gosen.lg.jp/material/files/group/7/iryoukikannenmatunensikyousin20261208.pdf",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "受診前に医療機関へ連絡してください。"
+    }
+  ]
+}

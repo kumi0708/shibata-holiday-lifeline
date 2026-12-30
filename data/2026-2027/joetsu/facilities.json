@@ -1,0 +1,426 @@
+{
+  "items": [
+    {
+      "name": "市役所市民課（窓口）",
+      "category": "行政",
+      "source": {
+        "title": "上越市 年末（12月29日、30日）の窓口は開設しません",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/shiminka/nenmatu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "木田第一庁舎・浦川原区、柿崎区、板倉区の3総合事務所で戸籍届出受付。"
+    },
+    {
+      "name": "コンビニ証明書交付",
+      "category": "行政",
+      "source": {
+        "title": "上越市 年末（12月29日、30日）の窓口は開設しません",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/shiminka/nenmatu.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "小林古径記念美術館",
+      "category": "教育・文化",
+      "source": {
+        "title": "上越市 小林古径記念美術館 利用案内",
+        "url": "https://www.city.joetsu.niigata.jp/site/kokei/kokei-guidance.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "12/28・1/4は月曜通常休館。"
+    },
+    {
+      "name": "高田城三重櫓",
+      "category": "観光",
+      "source": {
+        "title": "上越市 高田城三重櫓の冬季開館",
+        "url": "https://www.city.joetsu.niigata.jp/site/museum/takada-castle-info.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "冬季開館日は公式参照。"
+    },
+    {
+      "name": "上越市立歴史博物館",
+      "category": "教育・文化",
+      "source": {
+        "title": "上越市 2026年12月23日更新 ご利用案内",
+        "url": "https://www.city.joetsu.niigata.jp/site/museum/museum-raikanannai.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "市民プラザ",
+      "category": "地域交流",
+      "source": {
+        "title": "上越市 2026年12月23日更新 市民プラザ",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/youchikanzai/sisetu-plaza-about.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "日本スキー発祥記念館",
+      "category": "観光",
+      "source": {
+        "title": "上越市 2026年12月23日更新 ご利用案内",
+        "url": "https://www.city.joetsu.niigata.jp/site/museum/sisetu-ski.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "直江津図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "直江津学びの交流館・直江津図書館 令和8年12月予定表",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/n-tosyo/manabi-yotei12.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "上越市総合体育館・上越勤労身体障害者体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "上越市 2026年12月23日更新 施設案内",
+        "url": "https://www.city.joetsu.niigata.jp/soshiki/sports/sisetu-taikukan-sports-gym.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "坂口記念館",
+      "category": "文化・教育",
+      "source": {
+        "title": "上越市 歴史博物館 企画展案内",
+        "url": "https://www.city.joetsu.niigata.jp/site/museum/2026-3-kikakuten.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "12月1日〜2月12日冬季休館。"
+    }
+  ],
+  "links": [
+    {
+      "name": "上越市 年末（12月29日、30日）の窓口は開設しません",
+      "url": "https://www.city.joetsu.niigata.jp/soshiki/shiminka/nenmatu.html"
+    },
+    {
+      "name": "上越市 小林古径記念美術館 利用案内",
+      "url": "https://www.city.joetsu.niigata.jp/site/kokei/kokei-guidance.html"
+    },
+    {
+      "name": "上越市 高田城三重櫓の冬季開館",
+      "url": "https://www.city.joetsu.niigata.jp/site/museum/takada-castle-info.html"
+    },
+    {
+      "name": "上越市 2026年12月23日更新 ご利用案内",
+      "url": "https://www.city.joetsu.niigata.jp/site/museum/museum-raikanannai.html"
+    },
+    {
+      "name": "上越市 2026年12月23日更新 市民プラザ",
+      "url": "https://www.city.joetsu.niigata.jp/soshiki/youchikanzai/sisetu-plaza-about.html"
+    },
+    {
+      "name": "上越市 2026年12月23日更新 ご利用案内",
+      "url": "https://www.city.joetsu.niigata.jp/site/museum/sisetu-ski.html"
+    },
+    {
+      "name": "直江津学びの交流館・直江津図書館 令和8年12月予定表",
+      "url": "https://www.city.joetsu.niigata.jp/soshiki/n-tosyo/manabi-yotei12.html"
+    },
+    {
+      "name": "上越市 2026年12月23日更新 施設案内",
+      "url": "https://www.city.joetsu.niigata.jp/soshiki/sports/sisetu-taikukan-sports-gym.html"
+    },
+    {
+      "name": "上越市 歴史博物館 企画展案内",
+      "url": "https://www.city.joetsu.niigata.jp/site/museum/2026-3-kikakuten.html"
+    }
+  ]
+}

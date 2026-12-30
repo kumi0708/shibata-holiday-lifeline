@@ -6,20 +6,24 @@
   <meta name="theme-color" content="#131715">
   <title>新発田 年末年始ライフライン</title>
   <meta name="description" content="新発田市の年末年始の公共施設、ごみ収集、休日診療、交通、初詣の公式案内を日付別に確認する非公式アプリ。">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js?v=20261230-2"></script>
+  <link rel="stylesheet" href="style.css?v=20261230-prefecture-1">
+  <script defer src="app.js?v=20261230-prefecture-1"></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ</a>
 <header class="mast">
-  <div class="brand"><span class="brand-mark" aria-hidden="true">雪</span><div><span class="code">SHIBATA / WINTER CIVIC GUIDE</span><span class="brand-sub">NIIGATA · JAPAN</span></div></div>
+  <div class="brand"><span class="brand-mark" aria-hidden="true">雪</span><div><span class="code" id="cityBrand">SHIBATA / WINTER CIVIC GUIDE</span><span class="brand-sub">NIIGATA · JAPAN</span></div></div>
   <span class="edition">2026 — 2027 <b>年末年始</b></span>
 </header>
 <main id="main">
+  <div class="city-bar">
+    <div><span class="code">AREA SELECT / 対象地域</span><p id="cityMessage" role="status" aria-live="polite">新発田市の生活情報</p></div>
+    <div class="city-select"><label for="city" class="sr-only">市町村を選択</label><select id="city"><option value="shibata">新発田市</option><option value="niigata">新潟市</option></select></div>
+  </div>
   <section class="hero" aria-labelledby="title">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> 新発田市 / 生活案内</p>
-      <h1 id="title">新発田 <br class="mobile-br">年末年始<br><span>ライフライン</span></h1>
+      <p class="eyebrow"><span class="dot"></span> <span id="cityLabel">新発田市</span> / 生活案内</p>
+      <h1 id="title"><span id="cityTitle" class="city-title">新発田</span> <br class="mobile-br">年末年始<br><span>ライフライン</span></h1>
       <p class="subtitle">今日の生活情報を、ひとつの画面に。</p>
       <p class="description">公式資料に掲載された休業日・収集予定・休日診療などを表示。リアルタイムの営業・混雑状況ではありません。</p>
     </div>
@@ -55,7 +59,7 @@
     <section id="waste" class="panel">
       <div class="panel-head"><span class="code">02 / WASTE CALENDAR</span><h2>ごみ収集</h2><p>地区別・次の収集日</p></div>
       <p id="wasteNote" class="muted"></p>
-      <div class="control"><label for="district">お住まいの地区・収集区分</label><select id="district"><option value="">地区を選択してください</option></select></div>
+      <div class="control"><label for="districtSearch">町名・地区コードで検索</label><input id="districtSearch" type="search" placeholder="例：中央区、大手通、A-1" disabled></div><div class="control"><label for="district">お住まいの地区・収集区分</label><select id="district"><option value="">地区を選択してください</option></select></div>
       <div class="control"><label for="wasteType">ごみの種類</label><select id="wasteType" disabled><option value="">すべての種類</option></select></div>
       <div class="next-display" id="wasteNext" aria-live="polite"><span class="code">NEXT COLLECTION</span><strong>地区を選択</strong><p>公開資料に記載された日付だけを表示します。</p></div>
       <div id="wasteList" class="list"></div><div id="wasteLinks" class="sources"></div>
@@ -80,7 +84,7 @@
   </div>
   <footer>
     <div><b>非公式の生活情報アプリ</b><p>掲載内容は各公式資料の確認時点の情報です。変更・臨時休業・天候による運行変更などは各公式サイトでご確認ください。</p><p>日本標準時 (JST) ／ 個人情報の送信・保存なし ／ 年度別データ</p></div>
-    <a href="https://www.city.shibata.lg.jp/" target="_blank" rel="noopener noreferrer">新発田市公式サイト ↗</a>
+    <a id="cityOfficial" href="https://www.city.shibata.lg.jp/" target="_blank" rel="noopener noreferrer">新発田市公式サイト ↗</a>
   </footer>
 </main>
 </body>

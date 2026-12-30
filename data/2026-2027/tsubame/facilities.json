@@ -1,0 +1,476 @@
+{
+  "items": [
+    {
+      "name": "市役所・パスポートセンター",
+      "category": "行政",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "水道局",
+      "category": "行政",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "中央公民館分館・各図書館",
+      "category": "図書館",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "中央・吉田・吉田北・分水公民館",
+      "category": "文化",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "文化会館、市民交流センター",
+      "category": "文化",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "産業史料館・分水良寛史料館・長善館史料館",
+      "category": "文化",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "燕体育センター・総合体育館（吉田・分水）",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "B&G海洋センター（プール）",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ビジョンよしだ",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "保健センター（臨時窓口）",
+      "category": "福祉",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "防災センター展示ホール",
+      "category": "文化",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "循環バスほか市内公共交通",
+      "category": "交通",
+      "source": {
+        "title": "広報つばめ 2026年12月1日号 年末年始業務日程",
+        "url": "https://www.city.tsubame.niigata.jp/material/files/group/1/20261201_01-28_2.pdf#page=7",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "スワロー号・やひこ号・おでかけきららん号・コミュニティバス実証運行。"
+    }
+  ]
+}

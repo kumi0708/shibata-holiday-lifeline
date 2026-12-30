@@ -1,0 +1,201 @@
+{
+  "items": [
+    {
+      "name": "出雲崎町役場",
+      "category": "行政",
+      "source": {
+        "title": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報",
+        "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "中央公民館・海岸公民館",
+      "category": "文化",
+      "source": {
+        "title": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報",
+        "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "良寛記念館",
+      "category": "文化",
+      "source": {
+        "title": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報",
+        "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "妻入り会館",
+      "category": "文化",
+      "source": {
+        "title": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報",
+        "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "unknown"
+        },
+        "2027-01-03": {
+          "status": "unknown"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "町民体育館・屋内ゲートボール場",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報",
+        "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "12/29・30・1/3は9～17時。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/file_contents/koho2026_1207_No619.pdf#page=17",
+      "name": "広報いずもざき 2026年12月号 年末年始公共施設の休館情報"
+    }
+  ]
+}

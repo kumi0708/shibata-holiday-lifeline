@@ -1,0 +1,1242 @@
+{
+  "items": [
+    {
+      "name": "市役所本館",
+      "category": "行政",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "戸籍届は夜間休日受付。"
+    },
+    {
+      "name": "高柳町事務所・西山町事務所",
+      "category": "行政",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "戸籍届は夜間休日受付。"
+    },
+    {
+      "name": "上下水道局料金センター",
+      "category": "行政",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜16:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "水道使用開始・中止等の届出と料金支払いのみ。"
+    },
+    {
+      "name": "元気館",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "西山町いきいき館",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "夜間利用がない日は17:00閉館。"
+    },
+    {
+      "name": "市民プラザ",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "8:30〜22:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "8:30〜22:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ソフィアセンター（図書館）",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:30〜19:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:30〜19:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "返却ポスト利用可。"
+    },
+    {
+      "name": "綾子舞会館",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:30〜16:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:30〜16:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ワークサポート柏崎",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "10:00〜17:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "10:00〜17:30"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "かしわざき市民活動センターまちから",
+      "category": "地域交流",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:30〜21:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:30〜21:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "文化会館アルフォーレ",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜22:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜22:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "夜間利用がない場合は19時まで。"
+    },
+    {
+      "name": "西山自然体験交流施設ゆうぎ",
+      "category": "観光",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "8:30〜17:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "8:30〜17:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "武道館",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "総合福祉センター",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        }
+      },
+      "note": "社会福祉協議会事務所は1/4営業再開。"
+    },
+    {
+      "name": "博物館",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        }
+      }
+    },
+    {
+      "name": "産業文化会館",
+      "category": "教育・文化",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜22:00"
+        }
+      }
+    },
+    {
+      "name": "ワークプラザ柏崎",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜18:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜22:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "柏崎・夢の森公園（施設）",
+      "category": "観光",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "公園内の出入りは自由。カフェ冬期休業。"
+    },
+    {
+      "name": "じょんのび村",
+      "category": "温泉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "こども自然王国",
+      "category": "観光",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "スキー場営業は積雪状況次第。"
+    },
+    {
+      "name": "西山ふるさと公苑",
+      "category": "観光",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "西遊館は冬季休館。"
+    },
+    {
+      "name": "雪割草の湯",
+      "category": "温泉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        }
+      }
+    },
+    {
+      "name": "シーユース雷音（日帰り入浴）",
+      "category": "温泉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "15:00〜20:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "15:00〜20:00"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "15:00〜20:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "キッズマジック",
+      "category": "福祉",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "10:00〜16:00"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜16:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "アクアパーク（アイスリンク）",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "アクアパーク（レジャープール）",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "12:00〜18:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "アクアパーク（トレーニング室・浴室）",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "10:00〜18:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "10:00〜20:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "9:00〜17:00"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "スポーツハウス",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "球技場 9:00〜21:30・室内プール14:00〜20:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "球技場 9:00〜21:30・室内プール14:00〜20:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "西山総合体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+        "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:00"
+        }
+      },
+      "note": "改修工事で一部利用不可の場合あり。"
+    }
+  ],
+  "links": [
+    {
+      "name": "柏崎市 公共施設の年末年始の営業日（2026年12月28日更新）",
+      "url": "https://www.city.kashiwazaki.lg.jp/shiseijoho/koho/genkihasshinkakaranooshirase/23337.html"
+    }
+  ]
+}

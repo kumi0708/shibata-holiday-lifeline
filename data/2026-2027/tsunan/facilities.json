@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "name": "農と縄文の体験実習館 なじょもん",
+      "category": "文化",
+      "source": {
+        "title": "広報つなん 2026年12月20日号 なじょもん年末年始休館",
+        "url": "https://www.town.tsunan.niigata.jp/uploaded/life/29661_123460_misc.pdf#page=20",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.town.tsunan.niigata.jp/uploaded/life/29661_123460_misc.pdf#page=20",
+      "name": "広報つなん 2026年12月20日号 なじょもん年末年始休館"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "name": "畑野温泉松泉閣（日帰り入浴）",
+      "category": "観光",
+      "source": {
+        "title": "佐渡市 市役所の年末年始休業日",
+        "url": "https://www.city.sado.niigata.jp/site/shihou-sado/44989.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "unknown"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "クリーンセンター",
+      "category": "ごみ",
+      "source": {
+        "title": "佐渡市 市役所の年末年始休業日",
+        "url": "https://www.city.sado.niigata.jp/site/shihou-sado/44989.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

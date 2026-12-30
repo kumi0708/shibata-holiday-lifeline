@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "name": "湯沢町公民館",
+      "category": "文化",
+      "source": {
+        "title": "広報ゆざわ 2026年12月27日号 13頁",
+        "url": "https://www.town.yuzawa.lg.jp/material/files/group/9/kouhouyuzawa-261227.pdf#page=13",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "町内共同浴場",
+      "category": "温泉",
+      "source": {
+        "title": "広報ゆざわ2026年12月27日号 14頁",
+        "url": "https://www.town.yuzawa.lg.jp/material/files/group/9/kouhouyuzawa-261227.pdf#page=14",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open"
+        },
+        "2027-01-01": {
+          "status": "open"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "各共同浴場は12/29～1/3休まず営業。振替休業日は施設ごとに異なる。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.town.yuzawa.lg.jp/material/files/group/9/kouhouyuzawa-261227.pdf#page=13",
+      "name": "広報ゆざわ 2026年12月27日号 13頁"
+    },
+    {
+      "url": "https://www.town.yuzawa.lg.jp/material/files/group/9/kouhouyuzawa-261227.pdf#page=14",
+      "name": "広報ゆざわ2026年12月27日号 14頁"
+    }
+  ]
+}

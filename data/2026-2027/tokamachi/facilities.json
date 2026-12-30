@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "十日町情報館",
+      "category": "図書館",
+      "source": {
+        "title": "十日町情報館 年末年始休館案内",
+        "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/sonohokanokyoikukikan/2/gyomu/1450417280019.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜19:00"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休館中はブックポストも利用不可。"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "name": "弥彦村図書館（らいわ弥彦）",
+      "category": "図書館",
+      "source": {
+        "title": "弥彦村図書館 2026年12月21日 年末年始休館案内",
+        "url": "https://www.vill.yahiko.niigata.jp/news/detail.html?content=1544",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "休館期間中はブックポストも休止。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.vill.yahiko.niigata.jp/news/detail.html?content=1544",
+      "name": "弥彦村図書館 2026年12月21日 年末年始休館案内"
+    }
+  ]
+}

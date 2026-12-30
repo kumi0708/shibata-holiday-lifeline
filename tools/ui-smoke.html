@@ -6,7 +6,7 @@ async function run(w){
   const box=document.createElement('section'),h=document.createElement('h2'),frame=document.createElement('iframe');
   h.textContent=w+'px';frame.width=w;frame.title=w+'px preview';box.append(h,frame);document.querySelector('#frames').append(box);
   // Set intrinsic width without shrinking the iframe at narrow fixture viewport.
-  frame.style.maxWidth='none';frame.src='../?date=2026-12-30&v=20261230-2';
+  frame.style.maxWidth='none';frame.src='../?date=2026-12-30&v=20261230-prefecture-1';
   await new Promise(r=>frame.onload=r);const d=frame.contentDocument;for(let i=0;i<100&&d.body.dataset.ready!=='true';i++)await pause(100);
   const get=id=>d.getElementById(id),prefix=w+'px ';
   check(d.body.dataset.ready==='true',prefix+'loaded');
@@ -25,6 +25,43 @@ async function run(w){
   else check(district.disabled,prefix+'unavailable districts safely disabled');
   check(d.querySelector('a[href="tel:119"]')!==null,prefix+'119 link');
   check(d.documentElement.scrollWidth<=w,prefix+'no overflow after interactions');
+  check(get('city').options.length===30,prefix+'30 municipalities');
+  check(d.body.dataset.city==='shibata'&&get('city').value==='shibata',prefix+'default Shibata');
+  get('facilitySearch').value='TEST';get('facilitySearch').dispatchEvent(new Event('input',{bubbles:true}));
+  const switchCity=async id=>{get('city').value=id;get('city').dispatchEvent(new Event('change',{bubbles:true}));for(let i=0;i<100&&(d.body.dataset.ready!=='true'||d.body.dataset.city!==id);i++)await pause(100);};
+  await switchCity('niigata');
+  check(d.body.dataset.ready==='true'&&get('cityLabel').textContent==='新潟市'&&get('cityOfficial').href.includes('city.niigata.lg.jp'),prefix+'Niigata identity');
+  check(get('facilitySearch').value===''&&get('district').value===''&&get('wasteType').value==='',prefix+'filters cleared');
+  check(new URL(frame.contentWindow.location.href).searchParams.get('city')==='niigata',prefix+'city URL');
+  check(get('viewDate').value==='2026-12-30',prefix+'date retained on switch');
+  check(d.documentElement.scrollWidth<=w,prefix+'Niigata no horizontal overflow');
+  check(get('facilityStats').textContent==='2開館予定70休み0未確認',prefix+'Niigata verified facility counts');
+  check(get('district').options.length===157,prefix+'Niigata 156 collection groups');
+  get('districtSearch').value='中央区';get('districtSearch').dispatchEvent(new Event('input',{bubbles:true}));
+  check(get('district').options.length===37,prefix+'Niigata ward search');
+  get('district').selectedIndex=1;get('district').dispatchEvent(new Event('change',{bubbles:true}));
+  get('viewDate').value='2026-12-31';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
+  check(get('wasteNext').textContent.includes('燃やすごみ（特別収集）'),prefix+'Niigata special Dec31 collection');
+  get('viewDate').value='2027-01-01';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
+  check(!get('wasteNext').textContent.includes('今日の収集予定'),prefix+'Niigata Jan1 no collection');
+  await switchCity('nagaoka');
+  check(get('district').options.length===30 && get('districtSearch').value==='',prefix+'Nagaoka 29 groups and reset');
+  await switchCity('agano');
+  check(get('wasteNext').textContent.includes('ごみ収集休止'),prefix+'Agano official Jan1 closure');
+  get('viewDate').value='2026-12-30';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
+
+  const raw=await (await fetch('../data/2026-2027/municipalities.json')).json(),rows=Array.isArray(raw)?raw:(raw.municipalities||raw.items||[]);
+  const fallback=rows.find(x=>!x.datasets?.includes('facilities'));
+  if(fallback){await switchCity(fallback.id);check(d.body.dataset.ready==='true'&&get('cityLabel').textContent===fallback.name&&d.querySelectorAll('#facilityList [data-status]').length===0,prefix+'unverified city no borrowed facilities');check(get('facilityList').textContent.includes('確認済み')&&get('facilityList').querySelector('a'),prefix+'fallback official link');}
+  if(w===1360){for(const m of rows){if(m.id==='shibata')continue;await switchCity(m.id);check(d.body.dataset.ready==='true'&&get('cityLabel').textContent===m.name&&d.querySelectorAll('#facilityList [data-status]').length>0,prefix+m.id+' real facility dataset');}}
+  await switchCity('shibata');
+  check(d.body.dataset.ready==='true'&&get('facilityStats').textContent==='7開館予定52休み0未確認',prefix+'return Shibata verified counts');
+  check(new URL(frame.contentWindow.location.href).searchParams.get('city')===null,prefix+'default city URL restored');
+  // Query parameter directly initializes Niigata, not merely via selector.
+  await new Promise(r=>{frame.onload=r;frame.src='../?city=niigata&date=2026-12-30&v=20261230-prefecture-1';});
+  const direct=frame.contentDocument;for(let i=0;i<100&&direct.body.dataset.ready!=='true';i++)await pause(100);
+  check(direct.body.dataset.city==='niigata'&&direct.getElementById('city').value==='niigata',prefix+'direct city URL');
+
 }
 (async()=>{for(const w of widths)try{await run(w);}catch(e){check(false,w+'px '+e.message);}document.getElementById('result').textContent=assertions.pass+' passed / '+assertions.fail+' failed';document.body.dataset.fail=assertions.fail;})();
 </script></html>

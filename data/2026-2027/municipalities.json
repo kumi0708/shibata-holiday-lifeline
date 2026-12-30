@@ -1,0 +1,571 @@
+[
+  {
+    "id": "shibata",
+    "name": "新発田市",
+    "url": "https://www.city.shibata.lg.jp/",
+    "datasets": [
+      "facilities",
+      "waste",
+      "services"
+    ],
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "id": "niigata",
+    "name": "新潟市",
+    "url": "https://www.city.niigata.lg.jp/",
+    "facilitiesUrl": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+    "wasteUrl": "https://www.city.niigata.lg.jp/kurashi/gomi/gomishigen/gomidasi/gomi_calemder/",
+    "medicalUrl": "https://www.city.niigata.lg.jp/iryo/iryo/kyukyu/index.files/R8nenmatunensi.pdf",
+    "transitUrl": "https://www.niigata-kotsu.co.jp/~noriai/news/infomation/2026/nenmatsu2026-2027/operation.html",
+    "shrinesUrl": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+    "checkedAt": "2026-12-30",
+    "datasets": [
+      "services",
+      "facilities",
+      "waste"
+    ],
+    "wasteHolidayUrl": "https://www.city.niigata.lg.jp/kurashi/nenmatsunenshiR8-R9.html",
+    "wasteNote": "12/31は全市で燃やすごみ特別収集のみ。1/1〜3は収集なし。"
+  },
+  {
+    "name": "長岡市",
+    "url": "https://www.city.nagaoka.niigata.jp/",
+    "facilitiesUrl": "https://www.city.nagaoka.niigata.jp/shisei/cate02/tayori/file/0812/0812pdf/18-19.pdf",
+    "wasteUrl": "https://www.city.nagaoka.niigata.jp/shisei/cate10/kankyo/19.html",
+    "medicalUrl": "https://www.city.nagaoka.niigata.jp/fukushi/cate01/isya.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "nagaoka",
+    "datasets": [
+      "services",
+      "facilities",
+      "waste"
+    ],
+    "wasteHolidayUrl": "https://www.city.nagaoka.niigata.jp/shisei/cate02/tayori/file/0812/0812pdf/867.pdf#page=10",
+    "wasteNote": "12/31〜1/3は収集なし、12/29・30はびん・缶・ペットボトル収集なし。"
+  },
+  {
+    "name": "三条市",
+    "url": "https://www.city.sanjo.niigata.jp/",
+    "facilitiesUrl": "https://www.city.sanjo.niigata.jp/shisetsu/17885.html",
+    "wasteUrl": "https://www.city.sanjo.niigata.jp/soshiki/shimimbu/kankyoka/gomigenryo/gomi/gomikarennda/19980.html",
+    "medicalUrl": "https://www.city.sanjo.niigata.jp/kenko_fukushi/kyukyu/5050.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "sanjo",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "柏崎市",
+    "url": "https://www.city.kashiwazaki.lg.jp/",
+    "facilitiesUrl": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/sogokikakubu/genkihasshinka/1/9/23336.html",
+    "wasteUrl": "https://www.city.kashiwazaki.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi_shigembutsunowakekata_dashikata/29843.html",
+    "medicalUrl": "https://www.city.kashiwazaki.lg.jp/kenko_fukushi_kaigo/kenko_iryo/chiikiiryo/10245.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "kashiwazaki",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "年末年始の燃やすごみは12/30～1/1収集なし。他の分別・地区の予定は公式カレンダーで確認。",
+    "wasteNotices": [
+      {
+        "title": "燃やすごみ収集休止",
+        "dates": [
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "note": "年末年始の燃やすごみは12/30～1/1収集なし。他の分別・地区の予定は公式カレンダーで確認。",
+        "source": {
+          "title": "柏崎市・年末年始ごみ収集案内",
+          "url": "https://www.city.kashiwazaki.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi_shigembutsunowakekata_dashikata/50142.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.kashiwazaki.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi_shigembutsunowakekata_dashikata/50142.html"
+  },
+  {
+    "name": "加茂市",
+    "url": "https://www.city.kamo.niigata.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.kamo.niigata.jp/docs/36145.html",
+    "medicalUrl": "https://www.city.kamo.niigata.jp/docs/30433.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "kamo",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "十日町市",
+    "url": "https://www.city.tokamachi.lg.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.tokamachi.lg.jp/dekigoto/gomi_recycle/5253.html",
+    "medicalUrl": "https://www.city.tokamachi.lg.jp/kurashi_tetsuzuki/bousai_anzen/saigai_bosaijoho/5509.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "tokamachi",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "見附市",
+    "url": "https://www.city.mitsuke.niigata.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.mitsuke.niigata.jp/soshiki/20/22983.html",
+    "medicalUrl": "https://www.city.mitsuke.niigata.jp/soshiki/6/1044.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "mitsuke",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "村上市",
+    "url": "https://www.city.murakami.lg.jp/",
+    "facilitiesUrl": "https://www.city.murakami.lg.jp/soshiki/130/nenmatunensigyoumuannai.html",
+    "wasteUrl": "https://www.city.murakami.lg.jp/site/gomi-recycle/r8-gomikare.html",
+    "medicalUrl": "https://www.city.murakami.lg.jp/soshiki/32/holiday-night-medical.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "murakami",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "燕市",
+    "url": "https://www.city.tsubame.niigata.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.tsubame.niigata.jp/kurashi/gomi/1/2/gomi_calendar.html",
+    "medicalUrl": "https://www.city.tsubame.niigata.jp/kenko/kenko/12/3688.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "tsubame",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "家庭ごみ収集は地区別2026年度カレンダー通り。臨時収集・休止日は地区ごとに確認。",
+    "wasteHolidayUrl": "https://www.city.tsubame.niigata.jp/soshiki/shimin_seikatsu/3/1/2/23380.html"
+  },
+  {
+    "name": "糸魚川市",
+    "url": "https://www.city.itoigawa.lg.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.itoigawa.lg.jp/page/1320.html",
+    "medicalUrl": "https://www.city.itoigawa.lg.jp/page/19478.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "itoigawa",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "妙高市",
+    "url": "https://www.city.myoko.niigata.jp/",
+    "facilitiesUrl": "https://www.city.myoko.niigata.jp/docs/3928.html",
+    "wasteUrl": "https://www.city.myoko.niigata.jp/docs/43910.html",
+    "medicalUrl": "https://www.city.myoko.niigata.jp/docs/835.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "myoko",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "五泉市",
+    "url": "https://www.city.gosen.lg.jp/",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.city.gosen.lg.jp/life_procedures/3/1/10623.html",
+    "medicalUrl": "https://www.city.gosen.lg.jp/info/5563.html",
+    "transitUrl": null,
+    "shrinesUrl": "https://gosen-kankou.niigata.jp/information/9593/",
+    "checkedAt": "2026-12-30",
+    "id": "gosen",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "上越市",
+    "url": "https://www.city.joetsu.niigata.jp/",
+    "facilitiesUrl": "https://www.city.joetsu.niigata.jp/site/koho-joetsu/webkoho-2026-12.html",
+    "wasteUrl": "https://www.city.joetsu.niigata.jp/soshiki/seikatsu/gomibunnbetsucarenda.html",
+    "medicalUrl": "https://www.city.joetsu.niigata.jp/soshiki/chiikiiryou/lifeguide-345.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "joetsu",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "1/1～1/3はごみ収集休止。資源物の常時回収ステーションは12/28 17時～1/4 10時休止。地区の日程は公式カレンダーを参照。",
+    "wasteNotices": [
+      {
+        "title": "ごみ収集休止（全市）",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "note": "1/1～1/3はごみ収集休止。資源物の常時回収ステーションは12/28 17時～1/4 10時休止。地区の日程は公式カレンダーを参照。",
+        "source": {
+          "title": "上越市・年末年始ごみ収集案内",
+          "url": "https://www.city.joetsu.niigata.jp/site/koho-joetsu/webkoho-2026-12.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.joetsu.niigata.jp/site/koho-joetsu/webkoho-2026-12.html"
+  },
+  {
+    "name": "阿賀野市",
+    "url": "https://www.city.agano.niigata.jp/",
+    "facilitiesUrl": "https://www.city.agano.niigata.jp/shisei_machizukuri/koho_kocho/kohoagano/19/16836.html",
+    "wasteUrl": "https://www.city.agano.niigata.jp/benrinaservice/garbage_search/chikubetsu/12664.html",
+    "medicalUrl": "https://www.city.agano.niigata.jp/kenko_iryo_fukushi/iryo_kenko/iryokikan_hokencenter/4471.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "agano",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "市の訂正後資料では12/31～1/3のごみ収集を休止。クリーンセンターあがのがわは1/1～1/3休業。地区別収集日は公式カレンダーで確認。",
+    "wasteNotices": [
+      {
+        "title": "ごみ収集休止（全市）",
+        "dates": [
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "note": "市の訂正後資料では12/31～1/3のごみ収集を休止。クリーンセンターあがのがわは1/1～1/3休業。地区別収集日は公式カレンダーで確認。",
+        "source": {
+          "title": "阿賀野市・年末年始ごみ収集案内",
+          "url": "https://www.city.agano.niigata.jp/shisei_machizukuri/koho_kocho/kohoagano/19/16836.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.agano.niigata.jp/shisei_machizukuri/koho_kocho/kohoagano/19/16836.html"
+  },
+  {
+    "name": "佐渡市",
+    "url": "https://www.city.sado.niigata.jp/",
+    "facilitiesUrl": "https://www.city.sado.niigata.jp/site/shihou-sado/44989.html",
+    "wasteUrl": "https://www.city.sado.niigata.jp/soshiki/2013/79776.html",
+    "medicalUrl": "https://www.city.sado.niigata.jp/soshiki/2007/4080.html",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "sado",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "12/31～1/3はごみ収集・クリーンセンター休業。地区によって日程が変わるためカレンダー確認。",
+    "wasteNotices": [
+      {
+        "title": "ごみ収集休止（全市）",
+        "dates": [
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "note": "12/31～1/3はごみ収集・クリーンセンター休業。地区によって日程が変わるためカレンダー確認。",
+        "source": {
+          "title": "佐渡市・年末年始ごみ収集案内",
+          "url": "https://www.city.sado.niigata.jp/site/shihou-sado/44989.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.sado.niigata.jp/site/shihou-sado/44989.html"
+  },
+  {
+    "name": "小千谷市",
+    "url": "https://www.city.ojiya.niigata.jp/",
+    "facilitiesUrl": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/2027-2028gyoumu.html",
+    "wasteUrl": "https://www.city.ojiya.niigata.jp/soshiki/kankyo/gominochikubetushuushuuyoubi.html",
+    "medicalUrl": null,
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "ojiya",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "12/31～1/3はごみ収集と処理場への直接搬入を休止。12/30・1/4は通常収集（地区カレンダーを参照）。",
+    "wasteNotices": [
+      {
+        "title": "ごみ収集休止（全市）",
+        "dates": [
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "note": "12/31～1/3はごみ収集と処理場への直接搬入を休止。12/30・1/4は通常収集（地区カレンダーを参照）。",
+        "source": {
+          "title": "小千谷市・年末年始ごみ収集案内",
+          "url": "https://www.city.ojiya.niigata.jp/soshiki/kankyo/nennmatunennshi.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.ojiya.niigata.jp/soshiki/kankyo/nennmatunennshi.html"
+  },
+  {
+    "name": "魚沼市",
+    "url": "https://www.city.uonuma.lg.jp/index2.html",
+    "facilitiesUrl": "https://www.city.uonuma.lg.jp/site/shihou/1045451.html",
+    "wasteUrl": "https://www.city.uonuma.lg.jp/site/shinsei-navi/2046.html",
+    "medicalUrl": "https://www.city.uonuma.lg.jp/page/1027326.html",
+    "transitUrl": "https://www.city.uonuma.lg.jp/page/1261.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "uonuma",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "南魚沼市",
+    "url": "https://www.city.minamiuonuma.niigata.jp/",
+    "facilitiesUrl": "https://www.city.minamiuonuma.niigata.jp/docs/89003.html",
+    "wasteUrl": "https://www.city.minamiuonuma.niigata.jp/docs/78472.html",
+    "medicalUrl": "https://www.city.minamiuonuma.niigata.jp/docs/5908.html",
+    "transitUrl": "https://www.city.minamiuonuma.niigata.jp/docs/6168.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "minamiuonuma",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "家庭ごみ収集は地区カレンダー通り。ごみ処理施設への直接搬入は1/1～1/3休止（収集日ではありません）。",
+    "wasteNotices": [
+      {
+        "title": "直接搬入休止",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "note": "家庭ごみ収集は地区カレンダー通り。ごみ処理施設への直接搬入は1/1～1/3休止（収集日ではありません）。",
+        "source": {
+          "title": "南魚沼市・年末年始ごみ収集案内",
+          "url": "https://www.city.minamiuonuma.niigata.jp/docs/89110.html",
+          "checked": "2026-12-30"
+        }
+      }
+    ],
+    "wasteHolidayUrl": "https://www.city.minamiuonuma.niigata.jp/docs/89110.html"
+  },
+  {
+    "name": "胎内市",
+    "url": "https://www.city.tainai.niigata.jp/",
+    "facilitiesUrl": "https://www.city.tainai.niigata.jp/tayori/20261215.html",
+    "wasteUrl": "https://www.city.tainai.niigata.jp/kurashi/sekatsu/gomi/r8gomikarender.html",
+    "medicalUrl": "https://www.city.tainai.niigata.jp/kurashi/kenko/kyukyu/index.html",
+    "transitUrl": "https://www.city.tainai.niigata.jp/kurashi/sekatsu/kotsu/norensu.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "tainai",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "聖籠町",
+    "url": "https://www.town.seiro.niigata.jp/",
+    "facilitiesUrl": "https://www.town.seiro.niigata.jp/7/5/1/1034.html",
+    "wasteUrl": "https://www.town.seiro.niigata.jp/8/6/1470.html",
+    "medicalUrl": "https://www.town.seiro.niigata.jp/3/3/4187.html",
+    "transitUrl": "https://www.town.seiro.niigata.jp/10/8/1899.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "seiro",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "弥彦村",
+    "url": "https://www.vill.yahiko.niigata.jp/index.html",
+    "facilitiesUrl": null,
+    "wasteUrl": "https://www.vill.yahiko.niigata.jp/life/?content=1065",
+    "medicalUrl": "https://www.vill.yahiko.niigata.jp/welfare/?content=115",
+    "transitUrl": "https://www.vill.yahiko.niigata.jp/life/?content=26",
+    "shrinesUrl": "https://www.yahiko-jinjya.or.jp/",
+    "checkedAt": "2026-12-30",
+    "id": "yahiko",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "年次表記を確認して最新の日程をご利用ください。"
+  },
+  {
+    "name": "田上町",
+    "url": "https://www.town.tagami.niigata.jp/",
+    "facilitiesUrl": "https://www.town.tagami.niigata.jp/docs/77555.html",
+    "wasteUrl": "https://www.town.tagami.niigata.jp/docs/8263.html",
+    "medicalUrl": "https://www.town.tagami.niigata.jp/docs/8395.html",
+    "transitUrl": "https://www.town.tagami.niigata.jp/kurashi/koutsu/",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "tagami",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "阿賀町",
+    "url": "https://www.town.aga.niigata.jp/index.html",
+    "facilitiesUrl": "https://www.town.aga.niigata.jp/machi_shokai/honcho_shishoannai/694.html",
+    "wasteUrl": "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/gomi_seikatsukankyo/518.html",
+    "medicalUrl": "https://www.town.aga.niigata.jp/agamachi_soshiki/kodomo_kenkosuishin/iryo/2520.html",
+    "transitUrl": "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/kokyokotsu/641.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "aga",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "出雲崎町",
+    "url": "https://www.town.izumozaki.niigata.jp/",
+    "facilitiesUrl": "https://www.town.izumozaki.niigata.jp/topics/2026120700024/",
+    "wasteUrl": "https://www.town.izumozaki.niigata.jp/kurashi/seikatsu/gomi-dashikata.html",
+    "medicalUrl": "https://www.town.izumozaki.niigata.jp/kurashi/kenko/kyukan-shinryo.html",
+    "transitUrl": "https://www.town.izumozaki.niigata.jp/kurashi/fukushi/matinokoutuushudan.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "izumozaki",
+    "datasets": [
+      "services",
+      "facilities"
+    ],
+    "wasteNote": "掲載カレンダーの年度表記に注意し、最新日程を町に確認してください。"
+  },
+  {
+    "name": "湯沢町",
+    "url": "https://www.town.yuzawa.lg.jp/",
+    "facilitiesUrl": "https://www.town.yuzawa.lg.jp/kurashinojoho/machinitsuiteshiritai/2/3/2946.html",
+    "wasteUrl": "https://www.town.yuzawa.lg.jp/kurashinojoho/kurashi_tetsuzuki/1/1/1/2766.html",
+    "medicalUrl": "https://www.town.yuzawa.lg.jp/kurashinojoho/kenko_iryo_fukushi/2/1/2053.html",
+    "transitUrl": "https://www.town.yuzawa.lg.jp/kurashinojoho/kurashi_tetsuzuki/3/5/7116.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "yuzawa",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "津南町",
+    "url": "https://www.town.tsunan.niigata.jp/",
+    "facilitiesUrl": "https://www.town.tsunan.niigata.jp/site/koho/r8-12-20.html",
+    "wasteUrl": "https://www.town.tsunan.niigata.jp/soshiki/zeimuchomin/gomi-calendar2026.html",
+    "medicalUrl": "https://www.town.tsunan.niigata.jp/soshiki/fukushihoken/kyukyu.html",
+    "transitUrl": "https://www.town.tsunan.niigata.jp/soshiki/somu/koukyoukoutsuu.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "tsunan",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "刈羽村",
+    "url": "https://www.vill.kariwa.niigata.jp/www/normal_top.jsp",
+    "facilitiesUrl": "https://www.vill.kariwa.niigata.jp/www/section/index.jsp",
+    "wasteUrl": "https://www.vill.kariwa.niigata.jp/www/info/detail.jsp?id=8241",
+    "medicalUrl": "https://www.vill.kariwa.niigata.jp/www/info/detail.jsp?id=6348",
+    "transitUrl": null,
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "kariwa",
+    "datasets": [
+      "services",
+      "facilities"
+    ]
+  },
+  {
+    "name": "関川村",
+    "url": "https://www.vill.sekikawa.niigata.jp/",
+    "facilitiesUrl": "https://www.vill.sekikawa.niigata.jp/reiki_int/reiki_honbun/e499RG00000005.html",
+    "wasteUrl": "https://www.vill.sekikawa.niigata.jp/life/12/679/79/index.html",
+    "medicalUrl": "https://www.pref.niigata.lg.jp/sec/chiikiiryo/sinryo-nenmatsu8.html",
+    "transitUrl": "https://www.vill.sekikawa.niigata.jp/life/9/88/index.html",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "sekikawa",
+    "datasets": [
+      "services",
+      "facilities",
+      "waste"
+    ]
+  },
+  {
+    "name": "粟島浦村",
+    "url": "https://www.vill.awashimaura.lg.jp/",
+    "facilitiesUrl": "https://www.vill.awashimaura.lg.jp/information/administration/",
+    "wasteUrl": "https://www.vill.awashimaura.lg.jp/information/process/",
+    "medicalUrl": "https://www.vill.awashimaura.lg.jp/information/life/",
+    "transitUrl": "https://www.vill.awashimaura.lg.jp/news/8088/",
+    "shrinesUrl": null,
+    "checkedAt": "2026-12-30",
+    "id": "awashimaura",
+    "datasets": [
+      "services",
+      "facilities",
+      "waste"
+    ]
+  }
+]

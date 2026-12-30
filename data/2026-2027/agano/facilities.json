@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "name": "市役所本庁舎・支所",
+      "category": "行政",
+      "source": {
+        "title": "阿賀野市 年末年始業務日程表の訂正",
+        "url": "https://www.city.agano.niigata.jp/shisei_machizukuri/koho_kocho/kohoagano/19/16836.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "クリーンセンターあがのがわ",
+      "category": "ごみ",
+      "source": {
+        "title": "阿賀野市 年末年始業務日程表の訂正",
+        "url": "https://www.city.agano.niigata.jp/shisei_machizukuri/koho_kocho/kohoagano/19/16836.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "unknown"
+        },
+        "2026-12-30": {
+          "status": "unknown"
+        },
+        "2026-12-31": {
+          "status": "unknown"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

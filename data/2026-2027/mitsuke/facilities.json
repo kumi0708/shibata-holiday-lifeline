@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "name": "市民税務課今町出張所",
+      "category": "行政",
+      "source": {
+        "title": "見附市 今町出張所臨時休業（2026年11月9日）",
+        "url": "https://www.city.mitsuke.niigata.jp/soshiki/5/27316.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "見附市役所",
+      "category": "行政",
+      "source": {
+        "title": "見附市 今町出張所臨時休業（2026年11月9日）",
+        "url": "https://www.city.mitsuke.niigata.jp/soshiki/5/27316.html",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "通常どおり"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "通常どおり"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "通常どおり"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

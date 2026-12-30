@@ -14,6 +14,12 @@ Select any of Niigata Prefecture’s 30 municipalities. Shibata remains the defa
 
 The municipal manifest, year-specific records, Niigata’s ward-based JSON subsets and shared prefectural service data keep records isolated. See the [Japanese README](README.md) for the data sources, converters and validation process.
 
+## Prefecture-wide browser screenshots
+
+![Niigata city displayed on desktop and mobile](docs/images/prefecture-browser-captures.svg)
+
+All 122 browser assertions passed across 320, 390 and 1360 px, including all 30 municipality switches, district search, special collection and telephone links.
+
 ## Initial Shibata screenshots
 
 ![Actual desktop and mobile browser captures](docs/images/browser-captures.svg)

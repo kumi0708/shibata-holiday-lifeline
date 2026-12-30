@@ -6,7 +6,7 @@ async function run(w){
   const box=document.createElement('section'),h=document.createElement('h2'),frame=document.createElement('iframe');
   h.textContent=w+'px';frame.width=w;frame.title=w+'px preview';box.append(h,frame);document.querySelector('#frames').append(box);
   // Set intrinsic width without shrinking the iframe at narrow fixture viewport.
-  frame.style.maxWidth='none';frame.src='../?date=2026-12-30&v=20261230-prefecture-1';
+  frame.style.maxWidth='none';frame.src='../?date=2026-12-30&v=20261231-verified-1';
   await new Promise(r=>frame.onload=r);const d=frame.contentDocument;for(let i=0;i<100&&d.body.dataset.ready!=='true';i++)await pause(100);
   const get=id=>d.getElementById(id),prefix=w+'px ';
   check(d.body.dataset.ready==='true',prefix+'loaded');
@@ -67,7 +67,7 @@ async function run(w){
   check(d.body.dataset.ready==='true'&&get('facilityStats').textContent==='7開館予定52休み0未確認',prefix+'return Shibata verified counts');
   check(new URL(frame.contentWindow.location.href).searchParams.get('city')===null,prefix+'default city URL restored');
   // Query parameter directly initializes Niigata, not merely via selector.
-  await new Promise(r=>{frame.onload=r;frame.src='../?city=niigata&date=2026-12-30&v=20261230-prefecture-1';});
+  await new Promise(r=>{frame.onload=r;frame.src='../?city=niigata&date=2026-12-30&v=20261231-verified-1';});
   const direct=frame.contentDocument;for(let i=0;i<100&&direct.body.dataset.ready!=='true';i++)await pause(100);
   check(direct.body.dataset.city==='niigata'&&direct.getElementById('city').value==='niigata',prefix+'direct city URL');
 

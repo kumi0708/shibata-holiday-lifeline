@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UI smoke test</title><style>body{font:14px system-ui;background:#161b18;color:#eee;margin:16px}iframe{display:block;height:900px;max-width:100%;border:1px solid #879e90;margin:12px 0 30px}pre{white-space:pre-wrap}h2{margin:0}section{overflow:auto}#result{font-weight:bold;color:#99eda8}</style><h1>UI smoke / 320・390・1360px</h1><p id="result">実行中…</p><pre id="log"></pre><div id="frames"></div><script>
+const widths=[320,390,1360],logs=[],assertions={pass:0,fail:0};
+const check=(ok,msg)=>{logs.push((ok?'PASS ':'FAIL ')+msg);assertions[ok?'pass':'fail']++;document.querySelector('#log').textContent=logs.join('\n');};
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+async function run(w){
+  const box=document.createElement('section'),h=document.createElement('h2'),frame=document.createElement('iframe');
+  h.textContent=w+'px';frame.width=w;frame.title=w+'px preview';box.append(h,frame);document.querySelector('#frames').append(box);
+  // Set intrinsic width without shrinking the iframe at narrow fixture viewport.
+  frame.style.maxWidth='none';frame.src='../?date=2026-12-30';
+  await new Promise(r=>frame.onload=r);const d=frame.contentDocument;for(let i=0;i<100&&d.body.dataset.ready!=='true';i++)await pause(100);
+  const get=id=>d.getElementById(id),prefix=w+'px ';
+  check(d.body.dataset.ready==='true',prefix+'loaded');
+  check(d.documentElement.scrollWidth<=w,prefix+'no horizontal overflow');
+  check(get('viewDate').value==='2026-12-30',prefix+'date preview');
+  get('dateNext').click();check(get('viewDate').value==='2026-12-31',prefix+'next date');
+  get('datePrev').click();check(get('viewDate').value==='2026-12-30',prefix+'previous date');
+  const statuses=[...d.querySelectorAll('#facilityList [data-status]')];check(statuses.every(x=>['open','closed','unknown'].includes(x.dataset.status)),prefix+'valid facility statuses');
+  get('viewDate').value='2027-03-01';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));check(!get('periodWarning').hidden,prefix+'out of period warning');
+  check([...d.querySelectorAll('#facilityList [data-status]')].every(x=>x.dataset.status==='unknown'),prefix+'no inferred status');
+  check(!d.querySelector('#medicalList [data-dated="true"]'),prefix+'no inferred doctor schedule');
+  get('viewDate').value='2026-12-30';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
+  const district=get('district');if(district.options.length>1){district.selectedIndex=1;district.dispatchEvent(new Event('change',{bubbles:true}));check(get('wasteNext').textContent.trim().length>25,prefix+'district selection');}
+  else check(district.disabled,prefix+'unavailable districts safely disabled');
+  check(d.querySelector('a[href="tel:119"]')!==null,prefix+'119 link');
+  check(d.documentElement.scrollWidth<=w,prefix+'no overflow after interactions');
+}
+(async()=>{for(const w of widths)try{await run(w);}catch(e){check(false,w+'px '+e.message);}document.getElementById('result').textContent=assertions.pass+' passed / '+assertions.fail+' failed';document.body.dataset.fail=assertions.fail;})();
+</script></html>

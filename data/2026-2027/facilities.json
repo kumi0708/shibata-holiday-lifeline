@@ -1,0 +1,2336 @@
+{
+  "items": [
+    {
+      "name": "市役所（ヨリネスしばた）・各支所",
+      "category": "行政",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "8:30〜17:15"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "8:30〜17:15"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "8:30〜17:15"
+        }
+      },
+      "note": "通常業務。市民生活課の主な窓口は9:00〜16:00。休業中も出生・死亡・婚姻などの戸籍届は本庁舎1階守衛室で24時間受付。通常業務時間は市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "ヨリネスしばた 共用スペース",
+      "category": "行政",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2026-12-30": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2027-01-02": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2027-01-03": {
+          "status": "open",
+          "hours": "8:30〜20:00"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "年末年始期間中は札の辻ラウンジなどの共用スペースのみ利用可。"
+    },
+    {
+      "name": "月岡温泉旅館組合・宿泊案内所",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "午前のみ",
+          "note": "短縮営業"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "月岡温泉協同浴場 美人の泉",
+      "category": "温泉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "受付14:00まで",
+          "note": "短縮営業"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "月岡温泉足湯 湯足美",
+      "category": "温泉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open"
+        },
+        "2027-01-01": {
+          "status": "open"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "新発田温泉 あやめの湯",
+      "category": "温泉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "紫雲の郷",
+      "category": "温泉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "open",
+          "hours": "18:00まで",
+          "note": "短縮営業"
+        },
+        "2027-01-01": {
+          "status": "open",
+          "hours": "18:00まで",
+          "note": "短縮営業"
+        },
+        "2027-01-02": {
+          "status": "open"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "道の駅 加治川",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "open"
+        },
+        "2026-12-30": {
+          "status": "open"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "open"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "生涯学習センター",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "施設は工事により2026年11月〜2027年3月末まで休館（学習コーナーも利用不可）。予約・支払窓口は別扱い。市公式「生涯学習センター休館のお知らせ」参照。"
+    },
+    {
+      "name": "市民文化会館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        }
+      },
+      "note": "貸館の開館日。公演・予約状況は施設へ確認。通常開館時間は市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "歴史図書館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "note": "一部展示のみ利用可"
+        }
+      },
+      "note": "1月5日は1階展示室2、ガイダンスコーナーのみ利用可。"
+    },
+    {
+      "name": "有機の里交流センター",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "建物は1月4日も休館。庭への出入りは可能。"
+    },
+    {
+      "name": "学校体育施設（体育館・武道場・グラウンド）",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "蕗谷虹児記念館",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "高齢者福祉センター金蘭荘",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "中央図書館（イクネスしばた）",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜20:00"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜20:00"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜20:00"
+        }
+      },
+      "note": "年末年始の休館は広報、通常の開館時間は市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "イクネスしばた（中央図書館を除く）・こどもセンター・えきまえ観光案内所",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "青少年健全育成センター・児童センター",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ユウネスしばた",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "豊浦地区公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        }
+      },
+      "note": "分館も年末年始休業。開館時間は各地区本館について市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "紫雲寺地区公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        }
+      },
+      "note": "分館も年末年始休業。開館時間は各地区本館について市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "加治川地区公民館",
+      "category": "教育・文化",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        },
+        "2027-01-05": {
+          "status": "open",
+          "hours": "9:00〜21:30"
+        }
+      },
+      "note": "分館も年末年始休業。開館時間は各地区本館について市公式「市庁舎などの業務時間・休業日」参照。"
+    },
+    {
+      "name": "健康長寿アクティブ交流センター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "隣保館",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "住吉コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "五十公野コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "佐々木コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "御幸町コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "ふれあいコミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "猿橋コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "菅谷コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "加治川コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "七葉コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "川東コミュニティセンター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "東豊コミュニティ防災センター",
+      "category": "地域交流",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "休業期間以外の利用は各センターへ確認。"
+    },
+    {
+      "name": "カルチャーセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "五十公野公園陸上競技場",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "松浦屋内多目的運動場",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "五十公野レクリエーションセンター",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "豊浦体育センター・真木山中央公園多目的練習場",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "中井・大島・加治川地区体育館",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "サン・ビレッジしばた",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "1月4日供用開始。競技施設の個人利用可否は施設へ確認。トレーニングルームは12月26日から休業。"
+    },
+    {
+      "name": "サン・ビレッジしばた トレーニングルーム",
+      "category": "スポーツ",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "open"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      },
+      "note": "LED照明工事のため12月26日〜28日も休止。1月4日供用開始。別途市公式の休止案内参照。"
+    },
+    {
+      "name": "新発田市観光協会",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "蔵春閣",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "刀剣伝承館 天田昭次記念館",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "市島邸",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "寺町たまり駅",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "新発田城",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "12月〜3月は冬季閉鎖。"
+    },
+    {
+      "name": "旧県知事公舎記念館",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "12月〜3月は冬季閉鎖。"
+    },
+    {
+      "name": "五十公野御茶屋",
+      "category": "観光",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "closed"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "closed"
+        },
+        "2027-01-05": {
+          "status": "closed"
+        }
+      },
+      "note": "12月〜3月は冬季閉鎖。"
+    },
+    {
+      "name": "健康プラザしうんじ（健康増進スタジオ含む）",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "ふれあい福祉センター（障がい者基幹相談支援センター・ほのぼの家族）",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "高齢者生きがいセンター",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "地域子育て支援センター",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "病児・病後児保育専用施設",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "こども家庭センター",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "新発田市ボランティアセンター",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "name": "虹の里交流館",
+      "category": "福祉",
+      "source": {
+        "title": "広報しばた 2026年12月1日号 8〜9頁（年末年始の業務案内）",
+        "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+        "checked": "2026-12-30"
+      },
+      "dates": {
+        "2026-12-28": {
+          "status": "unknown"
+        },
+        "2026-12-29": {
+          "status": "closed"
+        },
+        "2026-12-30": {
+          "status": "closed"
+        },
+        "2026-12-31": {
+          "status": "closed"
+        },
+        "2027-01-01": {
+          "status": "closed"
+        },
+        "2027-01-02": {
+          "status": "closed"
+        },
+        "2027-01-03": {
+          "status": "closed"
+        },
+        "2027-01-04": {
+          "status": "unknown"
+        },
+        "2027-01-05": {
+          "status": "unknown"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "name": "広報しばた 2026年12月1日号（8〜9ページ）",
+      "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/033/081/20261201-all.pdf#page=5",
+      "note": "今回の年末年始休業日・利用可能日を確認した一次資料。"
+    },
+    {
+      "name": "市庁舎などの業務時間・休業日",
+      "url": "https://www.city.shibata.lg.jp/machidukuri/about/chosha/1030286.html",
+      "note": "施設の通常業務時間と休業日。臨時休業の場合あり。"
+    },
+    {
+      "name": "生涯学習センター休館のお知らせ",
+      "url": "https://www.city.shibata.lg.jp/kurashi/kyouiku/shakai/1031007.html",
+      "note": "工事期間中の施設休館・窓口受付の例外。"
+    },
+    {
+      "name": "サン・ビレッジしばたトレーニングルーム供用休止について",
+      "url": "https://www.city.shibata.lg.jp/shisetsu/suports/1019540.html",
+      "note": "12月26日からの休止および1月4日供用開始。"
+    },
+    {
+      "name": "水道局（年末年始の漏水・水道手続き）",
+      "url": "https://www.city.shibata.lg.jp/kurashi/suido/suidokyoku/1001305.html",
+      "note": "新発田市給水区域：市水道局業務課 0254-20-0141。年末年始の受付は管工事業協同組合が代行。阿賀野市給水区域：阿賀野市上下水道局 0250-62-2159。市報12/1号8ページ（PDF 5ページ）も参照。"
+    },
+    {
+      "name": "市の断水・漏水・濁水情報",
+      "url": "https://www.city.shibata.lg.jp/kurashi/suido/josuido/1012880.html",
+      "note": "最新の公式情報を確認。このアプリはリアルタイムの断水状況を取得していません。"
+    }
+  ]
+}

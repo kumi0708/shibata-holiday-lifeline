@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131715">
+  <title>新発田 年末年始ライフライン</title>
+  <meta name="description" content="新発田市の年末年始の公共施設、ごみ収集、休日診療、交通、初詣の公式案内を日付別に確認する非公式アプリ。">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="mast">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">雪</span><div><span class="code">SHIBATA / WINTER CIVIC GUIDE</span><span class="brand-sub">NIIGATA · JAPAN</span></div></div>
+  <span class="edition">2026 — 2027 <b>年末年始</b></span>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> 新発田市 / 生活案内</p>
+      <h1 id="title">新発田 <br class="mobile-br">年末年始<br><span>ライフライン</span></h1>
+      <p class="subtitle">今日の生活情報を、ひとつの画面に。</p>
+      <p class="description">公式資料に掲載された休業日・収集予定・休日診療などを表示。リアルタイムの営業・混雑状況ではありません。</p>
+    </div>
+    <div class="day-console">
+      <span class="code">CALENDAR / JST</span>
+      <div class="day-heading"><strong id="dayBig">--</strong><span id="dayWeek">読み込み中</span></div>
+      <p id="dateMode" aria-live="polite">日本時間の日付を確認中</p>
+      <div class="date-input"><button id="datePrev" aria-label="前の日">◀</button><label for="viewDate" class="sr-only">表示日</label><input id="viewDate" type="date"><button id="dateNext" aria-label="次の日">▶</button></div>
+      <button id="today" class="today">今日に戻す</button>
+    </div>
+  </section>
+  <p id="periodWarning" class="warning" role="status" hidden></p>
+  <nav aria-label="ページ内メニュー" class="nav">
+    <a href="#facilities"><span>01</span>公共施設</a>
+    <a href="#waste"><span>02</span>ごみ収集</a>
+    <a href="#medical"><span>03</span>休日診療</a>
+    <a href="#transit"><span>04</span>交通</a>
+    <a href="#shrines"><span>05</span>初詣</a>
+  </nav>
+  <div class="primary-grid">
+    <section id="facilities" class="panel">
+      <div class="panel-head"><span class="code">01 / PUBLIC FACILITIES</span><h2>公共施設</h2><p>選んだ日の開館・休業予定</p></div>
+      <div id="facilityStats" class="stats" aria-live="polite"></div>
+      <div class="facility-filter">
+        <div class="control"><label for="facilityCategory">施設の種類</label><select id="facilityCategory"><option value="">すべての施設</option></select></div>
+        <div class="control"><label for="facilitySearch">施設名で検索</label><input id="facilitySearch" type="search" placeholder="例：図書館"></div>
+      </div>
+      <p id="facilitySummary" class="muted" aria-live="polite"></p>
+      <div id="facilityList" class="list" aria-live="polite"><p>公式データを読み込み中…</p></div>
+      <button id="facilityMore" class="today" hidden>さらに表示</button>
+      <div id="facilityLinks" class="sources"></div>
+    </section>
+    <section id="waste" class="panel">
+      <div class="panel-head"><span class="code">02 / WASTE CALENDAR</span><h2>ごみ収集</h2><p>地区別・次の収集日</p></div>
+      <p id="wasteNote" class="muted"></p>
+      <div class="control"><label for="district">お住まいの地区・収集区分</label><select id="district"><option value="">地区を選択してください</option></select></div>
+      <div class="control"><label for="wasteType">ごみの種類</label><select id="wasteType" disabled><option value="">すべての種類</option></select></div>
+      <div class="next-display" id="wasteNext" aria-live="polite"><span class="code">NEXT COLLECTION</span><strong>地区を選択</strong><p>公開資料に記載された日付だけを表示します。</p></div>
+      <div id="wasteList" class="list"></div><div id="wasteLinks" class="sources"></div>
+    </section>
+  </div>
+  <section id="medical" class="panel emergency-panel">
+    <div class="panel-head"><span class="code">03 / MEDICAL SUPPORT</span><h2>休日診療・救急</h2><p>急な体調悪化に備えて</p></div>
+    <div class="emergency"><div><span class="code">EMERGENCY</span><strong>119</strong></div><div><b>命に関わる症状や緊急時は119番</b><p>受診前は必ず医療機関へ電話し、当日の受け入れを確認してください。</p><a href="tel:119" class="emergency-link">119番へ電話</a></div></div>
+    <p id="medicalNotice" class="muted"></p>
+    <div id="medicalList" class="med-grid" aria-live="polite"><p>読み込み中…</p></div><div id="medicalLinks" class="sources"></div>
+  </section>
+  <div class="secondary-grid">
+    <section id="transit" class="panel">
+      <div class="panel-head"><span class="code">04 / TRANSIT</span><h2>バス・鉄道</h2><p>年末年始ダイヤ・運行情報は公式サイトへ</p></div>
+      <div id="transitList" class="list"></div>
+    </section>
+    <section id="shrines" class="panel">
+      <div class="panel-head"><span class="code">05 / FIRST VISIT</span><h2>初詣スポット</h2><p>所在地・公式案内をチェック</p></div>
+      <p class="muted">混雑の目安は公式発表がある場合のみ掲載します。現在の混雑状況を推測していません。</p>
+      <div id="shrineList" class="list"></div>
+    </section>
+  </div>
+  <footer>
+    <div><b>非公式の生活情報アプリ</b><p>掲載内容は各公式資料の確認時点の情報です。変更・臨時休業・天候による運行変更などは各公式サイトでご確認ください。</p><p>日本標準時 (JST) ／ 個人情報の送信・保存なし ／ 年度別データ</p></div>
+    <a href="https://www.city.shibata.lg.jp/" target="_blank" rel="noopener noreferrer">新発田市公式サイト ↗</a>
+  </footer>
+</main>
+</body>
+</html>

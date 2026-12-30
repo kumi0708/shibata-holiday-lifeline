@@ -26,6 +26,13 @@ All 122 browser assertions passed across 320, 390 and 1360 px, including all 30 
 
 All 36 browser checks passed at 320, 390 and 1360 px. New Year's Day schedules and the next collection date were also checked.
 
+## December 31 verification update
+
+- Ikunesu's full closure includes newspaper and study areas; book return exceptions and alternative study space are now documented using the [facility notice](https://www.ikunesu-shibata.jp/adiary/adiary.cgi/01161).
+- City hall closure and family-register submission instructions rechecked against the [city's official notice](https://www.city.shibata.lg.jp/machidukuri/about/chosha/1030286.html).
+- Shibata emergency and dental clinics and nearby Nakajo clinic now display consultation hours separately from reception hours for Dec 29–Jan 3; verified closed dates are also explicit. [Prefectural clinic schedule](https://www.pref.niigata.lg.jp/uploaded/attachment/520015.pdf).
+- Shibata's 21 waste collection groups and 829 scheduled events were already verified and included.
+
 ## Initial Shibata dataset
 
 - 59 public-facility schedule entries with date navigation, status badges and search.
@@ -36,7 +43,7 @@ All 36 browser checks passed at 320, 390 and 1360 px. New Year's Day schedules a
 
 ## Sources and limitations
 
-Checked on December 30, 2026 (JST). See the [Japanese README](README.md#データの期間と出典) and the individual records for source URLs and coverage. Facility schedules cover Dec 28–Jan 5, waste Dec 1–Jan 31, clinic Dec 26–Jan 4. Unknown dates are not inferred. Check your local collection group, call before visiting a clinic, and dial 119 in an emergency. Historical visitor numbers are not a live crowd forecast. Official source material remains subject to its publisher's terms.
+Checked on December 30 and 31, 2026 (JST); each source has its own date. See the [Japanese README](README.md#データの期間と出典) and the individual records for source URLs and coverage. Facility schedules cover Dec 28–Jan 5, waste Dec 1–Jan 31, clinic Dec 26–Jan 4. Unknown dates are not inferred. Check your local collection group, call before visiting a clinic, and dial 119 in an emergency. Historical visitor numbers are not a live crowd forecast. Official source material remains subject to its publisher's terms.
 
 ## Implementation
 

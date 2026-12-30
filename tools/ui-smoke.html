@@ -20,6 +20,15 @@ async function run(w){
   check(!d.querySelector('#medicalList [data-dated="true"]'),prefix+'no inferred doctor schedule');
   get('viewDate').value='2026-12-30';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
   check(get('facilityStats').textContent==='7開館予定52休み0未確認',prefix+'verified facility counts');
+  check(get('medicalList').textContent.includes('診療時間：19:30〜22:00')&&get('medicalList').textContent.includes('受付時間：19:30～21:30'),prefix+'Dec30 distinct consultation and reception');
+  check([...get('medicalList').querySelectorAll('article')].some(x=>x.textContent.includes('休日救急歯科')&&x.querySelector('.badge.closed')),prefix+'Dec30 dental closed');
+  get('dateNext').click();
+  check(get('medicalList').textContent.includes('診療時間：9:00〜17:00 / 18:30〜21:30')&&get('medicalList').textContent.includes('受付時間：09:00～11:30 / 13:30～16:30 / 18:30～21:00'),prefix+'Dec31 distinct consultation and reception');
+  check([...get('medicalList').querySelectorAll('article')].some(x=>x.textContent.includes('休日救急歯科')&&x.textContent.includes('診療時間：9:00〜17:00')&&x.textContent.includes('受付時間：09:00～11:30 / 13:30～16:30')),prefix+'Dec31 dental open');
+  get('facilitySearch').value='イクネス';get('facilitySearch').dispatchEvent(new Event('input',{bubbles:true}));
+  check(get('facilityList').textContent.includes('新聞コーナー・学習スペースも利用不可')&&get('facilityList').textContent.includes('返却ポスト')&&[...get('facilityList').querySelectorAll('[data-status]')].every(x=>x.dataset.status==='closed'),prefix+'Ikunesu closure and book return');
+  get('facilitySearch').value='';get('facilitySearch').dispatchEvent(new Event('input',{bubbles:true}));
+  get('datePrev').click();
   check(d.querySelector('a[href="tel:0252847119"]')!==null && d.querySelector('a[href="tel:7119"]')===null,prefix+'correct consultation telephone link');
   const district=get('district');if(district.options.length>1){district.selectedIndex=1;district.dispatchEvent(new Event('change',{bubbles:true}));check(get('wasteNext').textContent.trim().length>25,prefix+'district selection');}
   else check(district.disabled,prefix+'unavailable districts safely disabled');

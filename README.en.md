@@ -6,6 +6,12 @@ An unofficial, responsive civic dashboard for Shibata City during the 2026–202
 
 ![Data and date processing](docs/images/pipeline.svg)
 
+## Screenshots
+
+![Actual desktop and mobile browser captures](docs/images/browser-captures.svg)
+
+All 36 browser checks passed at 320, 390 and 1360 px. New Year's Day schedules and the next collection date were also checked.
+
 ## Features
 
 - 59 public-facility schedule entries with date navigation, status badges and search.

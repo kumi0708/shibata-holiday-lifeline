@@ -19,6 +19,8 @@ async function run(w){
   check([...d.querySelectorAll('#facilityList [data-status]')].every(x=>x.dataset.status==='unknown'),prefix+'no inferred status');
   check(!d.querySelector('#medicalList [data-dated="true"]'),prefix+'no inferred doctor schedule');
   get('viewDate').value='2026-12-30';get('viewDate').dispatchEvent(new Event('change',{bubbles:true}));
+  check(get('facilityStats').textContent==='7開館予定52休み0未確認',prefix+'verified facility counts');
+  check(d.querySelector('a[href="tel:0252847119"]')!==null && d.querySelector('a[href="tel:7119"]')===null,prefix+'correct consultation telephone link');
   const district=get('district');if(district.options.length>1){district.selectedIndex=1;district.dispatchEvent(new Event('change',{bubbles:true}));check(get('wasteNext').textContent.trim().length>25,prefix+'district selection');}
   else check(district.disabled,prefix+'unavailable districts safely disabled');
   check(d.querySelector('a[href="tel:119"]')!==null,prefix+'119 link');
